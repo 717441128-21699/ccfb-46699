@@ -1,0 +1,11 @@
+{
+  "name": "云雾岭茶厂春茶收青结算",
+  "short_name": "茶厂收青",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7f2",
+  "theme_color": "#14532d",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
